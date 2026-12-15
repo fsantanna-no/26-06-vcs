@@ -1375,22 +1375,22 @@ The solid \emph{archive} line is our benchmark and corresponds to the original
 compressed forum messages.
 The matching \emph{payloads} line just above holds the same data, now as
 objects in the chain Git repository.
-It accounts for only 26\% of the storage, with the remaining 74\% being the
+It accounts for only 25\% of the storage, with the remaining 75\% being the
 \FC overhead:
     the \emph{commits} (9\%) are the action metadata (Git commits) that
     constitute the chain DAG;
-    the \emph{snapshots} (65\%), which dominate storage, optimize the consensus
+    the \emph{snapshots} (66\%), which dominate storage, optimize the consensus
     algorithm (\S\ref{sec.design.consensus}).
 
 The snapshots overhead is therefore a tradeoff that favors replay time over
 disk space.
 In the bottom panel, the \emph{commits+snapshots} line measures this overhead,
-which grows slowly from 2.8$\times$ to 3.8$\times$ (\emph{total/payloads}).
+which stays between 3.4$\times$ and 4.0$\times$ (\emph{total/payloads}).
 An alternative we did not explore in this paper is to snapshot every $N$
 actions, favoring disk space over replay time.
 The \emph{commits} line shows the hypothetical floor with no snapshots at all
 ($N=\infty$), which stays at 1.3$\times$.
-In absolute terms, 34k Usenet posts take 150MB (4.5kB per post).
+In absolute terms, 34k Usenet posts take 159MB (4.7kB per post).
 
 \paragraph{Operations:}
 
