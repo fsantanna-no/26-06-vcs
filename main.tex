@@ -1643,7 +1643,7 @@ they reconnect (82min for 99\%).
 \centering
 \includegraphics[width=\columnwidth]{fork-depth-chat}
 \caption{
-    [Chat, draft] Fork depth as missing posts.
+    [Chat] Fork depth as missing posts.
 }
 \label{fig.forks.depth.chat}
 \end{figure}
@@ -1653,10 +1653,10 @@ chain, against 63\% in Usenet.
 Although chat posts are much more frequent (12s between posts, against 2.6h in
 Usenet), they also propagate in seconds (Figure~\ref{fig.prop.cov.chat}).
 Forks thus happen mostly when two posts are issued within the few seconds of
-propagation, and 99.7\% of posts miss at most 2 earlier posts.
-The deeper forks (32 posts, 0.08\%) come from two outages:
-    a conversation among three leaves, whose posts took 1h to reach all peers;
-    and a 1h split, during which a single leaf missed up to 86 posts.
+propagation, and 99.4\% of posts miss at most 2 earlier posts.
+The deeper forks (420 posts, 0.27\%) come from 31 short outages, in which
+one to three leaves keep posting while cut off from the network:
+    in the longest, a single leaf missed up to 136 posts over 1h.
 
 \begin{figure}[tp]
 \centering
