@@ -1407,8 +1407,8 @@ Figure~\ref{fig.ops.usenet} shows how \code{post} and \code{sync} times remain
 constant over chain size.
 Thanks to stored snapshots, it takes 0.1s for a post (\emph{post median}) and
 0.2s for a sync (\emph{sync median}).
-Even considering churn and long offline periods, 90\% of syncs take less than
-0.5s to complete (\emph{sync P90}).
+Even considering churn and long offline periods, 90\% of syncs take around
+0.5s or less to complete (\emph{sync P90}).
 %A sync carries 1 commit and 2.2kB (5 commits and 9.7kB at P90).
 
 We argue that constant operation times are key to scale \FC to large forums.
