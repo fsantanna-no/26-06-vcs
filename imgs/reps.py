@@ -1,5 +1,5 @@
 # Reps vs posts per author (log-log), one bubble per distinct
-# (posts, reps) pair, area ~ members. Data: reps.tsv (Usenet r5
+# (posts, reps) pair, area ~ members. Data: reps.tsv (Usenet r6
 # closed-chain replay, member likers; address, posts, posting_ticks, reps).
 # Usage: python3 reps.py > reps.svg; inkscape reps.svg --export-type=pdf
 #        (or: soffice --headless --convert-to pdf reps.svg)
