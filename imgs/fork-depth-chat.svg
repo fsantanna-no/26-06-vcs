@@ -36,8 +36,19 @@
 <text x="870.0" y="472.0" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#555555">&gt;10</text>
 <text x="490.0" y="504.0" font-family="Helvetica, Arial, sans-serif" font-size="28" text-anchor="middle" fill="#000000">missing posts</text>
 <text x="122.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="24" text-anchor="start" fill="#000000">posts</text>
+<polyline fill="none" stroke="#cccccc" stroke-width="8"  points="110.0,289.6 179.1,194.2 248.2,140.2 317.3,109.8 386.4,90.5 455.5,76.9 524.5,67.7 593.6,60.2 662.7,54.6 731.8,50.0 800.9,46.6 870.0,30.0"/>
 <polyline fill="none" stroke="#000000" stroke-width="3"  points="110.0,75.2 179.1,35.5 248.2,32.3 317.3,31.8 386.4,31.6 455.5,31.4 524.5,31.3 593.6,31.2 662.7,31.2 731.8,31.1 800.9,31.1 870.0,30.0"/>
+<line x1="540" x2="590" y1="270" y2="270" stroke="#000000" stroke-width="3" />
+<text x="600.0" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="24" text-anchor="start" fill="#000000">Chat</text>
+<line x1="540" x2="590" y1="304" y2="304" stroke="#cccccc" stroke-width="8" />
+<text x="600.0" y="312.0" font-family="Helvetica, Arial, sans-serif" font-size="24" text-anchor="start" fill="#000000">Usenet (all authors)</text>
 <line x1="110.0" y1="75.2" x2="196.3" y2="106.5" stroke="#555555" stroke-width="1.5"/>
 <circle cx="110.0" cy="75.2" r="8" fill="#ffffff" stroke="#000000" stroke-width="3"/>
 <text x="213.6" y="132.5" font-family="Helvetica, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#000000">0→89%</text>
+<line x1="110.0" y1="289.6" x2="182.5" y2="315.6" stroke="#555555" stroke-width="1.5"/>
+<circle cx="110.0" cy="289.6" r="8" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="199.8" y="341.6" font-family="Helvetica, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#000000">0→37%</text>
+<line x1="248.2" y1="32.3" x2="313.8" y2="61.4" stroke="#555555" stroke-width="1.5"/>
+<circle cx="248.2" cy="32.3" r="8" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="331.1" y="87.4" font-family="Helvetica, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#000000">2→99%</text>
 </svg>

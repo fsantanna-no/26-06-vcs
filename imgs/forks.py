@@ -54,8 +54,12 @@ mg=rows(F('fork-merges','tsv')) if os.path.exists(F('fork-merges','tsv')) else [
 CAP=11
 def Xa(v): return L+min(v,CAP)/CAP*(W-L-R)
 p=frame(Xa,[(v,str(v)) for v in range(0,11)]+[(CAP,'&gt;10')],'missing posts','posts')
+if SUF:   # chat: Usenet (all authors) as a gray reference
+    U=[int(r[2]) for r in rows('fork-miss.tsv')]
+    p.append(points(Xa,[min(v,CAP) for v in U],'#cccccc','',8,mk=0))
 for k in K: p.append(points(Xa,[min(v,CAP) for v in M[k]],*COL[k],mk=0 if k=='all' else 5))
 if len(K)>1: legend(p,[(NAME[k],)+COL[k] for k in K],L+430,T+240)
+else: legend(p,[('Chat',INK,'',3),('Usenet (all authors)','#cccccc','',8)],L+430,T+240)
 # marks: share up to a count, circled, with a leader line to the arrow of its label at (lx,lf)
 def le(vals,x): return sum(1 for v in vals if v<=x)/len(vals)
 def mark(vals,x,lx,lf,anchor,X=Xa):
@@ -67,6 +71,7 @@ def mark(vals,x,lx,lf,anchor,X=Xa):
     p.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="8" fill="{SURF}" stroke="{INK}" stroke-width="3"/>')
     p.append(txt(tx,ty,s,size=24,anchor=anchor,fill=INK))
 mark(M['all'],0,*((1.1,0.10) if len(K)>1 else (1.5,0.75)),'middle')
+if SUF: mark(U,0,1.3,0.24,'middle'); mark(M['all'],2,3.2,0.86,'middle')
 if M['on']: mark(M['on'],0,2.3,0.21,'middle')
 if M['lf']: mark(M['lf'],7,7.9,0.66,'middle')
 p.append('</svg>'); open(F('fork-depth','svg'),'w').write('\n'.join(p))
