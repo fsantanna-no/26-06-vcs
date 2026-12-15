@@ -1,10 +1,10 @@
 # Usenet forks (SVGs for the paper, one column; classes colored G/Y/R).
 # Data: fork-miss.tsv (per post: author class, earlier posts missing) and
-# fork-merges.tsv (per merge: reorders, fork life in hours). Both from r5.
-# fork-clamps.tsv (per clamped post: clamp delay P_i - S_i in hours, r5 final).
+# fork-merges.tsv (per merge: reorders, fork life in hours). Both from r6.
+# fork-clamps.tsv (per clamped post: clamp delay P_i - S_i in hours, r6 END).
 # fork-time stacks two panels: fork life and clamp delay (top), reorders (bottom).
 # Usage: python3 forks.py [chat]   -> fork-depth[-chat].svg, fork-time.svg; soffice --headless --convert-to pdf fork-*.svg
-# chat: fork-{miss,merges,clamps}-chat.tsv (no classes; r3 draft): fork-{depth,time}-chat.svg
+# chat: fork-{miss,merges,clamps}-chat.tsv (no classes; r4 END): fork-{depth,time}-chat.svg
 import math, collections, os, sys
 SUF=sys.argv[1] if len(sys.argv)>1 else ''
 def F(b,ext): return f'{b}-{SUF}.{ext}' if SUF else f'{b}.{ext}'
@@ -94,7 +94,7 @@ legend(p,[('merges',INK,'',3),('clamps',INK2,'8 5',3)],L+500,T+260)
 life.sort()
 def at(vals,f): return vals[int(f*len(vals))-1]                 # value at share f
 def share(vals,h): return sum(1 for v in vals if v<=h)/len(vals)  # share at value h
-MK=[(life,at(life,0.50),0.50,18,34),(life,at(life,0.99),0.99,18,34),(clamp,0,share(clamp,0),18,34)] if SUF else \
+MK=[(life,at(life,0.50),0.50,18,34),(life,at(life,0.98),0.98,18,34),(clamp,0,share(clamp,0),18,34)] if SUF else \
    [(life,at(life,0.25),0.25,-18,8),(life,at(life,0.90),0.90,18,34),(clamp,0,share(clamp,0),18,34),(clamp,at(clamp,0.90),0.90,18,34)]
 for vals,h,f,dx,dy in MK:   # marks, label beside
     cx,cy=Xb(h),Y(f); lab=('0' if h<=0 else f'{round(h*3600)}s' if SUF else f'{round(h)}h')+f'→{round(f*100)}%'
