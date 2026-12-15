@@ -1604,7 +1604,7 @@ In absolute terms, 155k chat posts take 334MB (2.1kB per post, against
 
 Figure~\ref{fig.ops.chat} shows that, unlike in Usenet, times grow slowly
 with the chain:
-from 0.09s to 0.14s for a post, and from 0.18s to 0.23s for a sync (medians
+from 0.08s to 0.12s for a post, and from 0.18s to 0.21s for a sync (medians
 of the first and last 10k posts).
 Although chat payloads are 56$\times$ smaller, times are not lower than in
 Usenet, which suggests that they are dominated by the fixed cost of each
@@ -1613,8 +1613,9 @@ In contrast, the sync P90 is lower (0.3s against 0.5s), since peers are always
 online and catch up in small steps:
     a sync carries 1 commit and 557B (2 commits and 738B at P90), against
     1 commit and 2.2kB (5 commits and 9.7kB at P90) in Usenet.
-The spikes (e.g., at 23k, 76k, and 116k) coincide with bursts in the archive,
-in which 1k messages arrive within a day instead of the usual 5 days.
+The bumps in the sync P90 (e.g., at 23k, 46k, and 116k) coincide with bursts
+in the archive, in which 1k messages arrive within a day instead of the
+usual 5 days.
 
 \paragraph{Propagation:}
 
